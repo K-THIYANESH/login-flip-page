@@ -192,12 +192,10 @@
     }
 
     .brand-mark {
-      width: 26px; height: 26px;
-      border-radius: 7px;
-      background: var(--accent);
-      color: var(--card-front);
-      display: grid;
-      place-items: center;
+      width: 30px;
+      height: 30px;
+      display: block;
+      object-fit: contain;
       flex-shrink: 0;
     }
 

@@ -643,8 +643,8 @@
         authStage.removeAttribute('aria-hidden');
       }
       syncDeckHeight();
-      if (initialCard && initialCard !== frontCard) {
-        flipTo(initialCard);
+      if (initialCard && initialCard !== mode) {
+        shuffle(initialCard);
       }
     }
 
